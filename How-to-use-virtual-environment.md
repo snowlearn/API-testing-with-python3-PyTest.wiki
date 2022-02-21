@@ -1,4 +1,6 @@
 在本机创建虚拟环境
+0. pip install virtualenv
+
 1. 下载并安装python3
 
 2. 创建一个文件夹
